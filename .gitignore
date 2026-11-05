@@ -1,0 +1,24 @@
+# Never commit individual-level or large result files
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+*.vcf
+*.vcf.gz
+*.bgen
+*.sample
+*.kin0
+*.eigenvec
+*.rda
+*.txt.gz
+*.tbl
+*pheno*
+*covariate*
+*_ids*
+*remove*.txt
+*keep*.txt
+logs/
+*.log
+*.out
